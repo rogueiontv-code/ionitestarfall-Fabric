@@ -41,7 +41,7 @@ public final class ModBlocks {
 
 		ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, IoniteStarfall.id(name));
 		Registry.register(BuiltInRegistries.ITEM, itemKey,
-				new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix().setId(itemKey)));
+				new BlockItem(block, new Item.Properties().useBlockDescriptionPrefix().fireResistant().setId(itemKey)));
 		return block;
 	}
 

@@ -10,7 +10,10 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BowItem;
 import net.minecraft.world.item.CrossbowItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.MaceItem;
+import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.component.ChargedProjectiles;
+import net.minecraft.world.item.component.Weapon;
 import net.minecraft.world.item.equipment.ArmorType;
 
 import com.rogueion.ionitestarfall.IoniteStarfall;
@@ -35,7 +38,7 @@ public final class ModItems {
 			new Item.Properties().shovel(ModMaterials.TOOL, 1.5F, -3.0F));
 
 	public static final Item IONITE_HOE = register("ionite_hoe", Item::new,
-			new Item.Properties().hoe(ModMaterials.TOOL, -3.5F, 0.0F));
+			new Item.Properties().hoe(ModMaterials.TOOL, -4.0F, 0.0F));
 
 	public static final Item IONITE_BOW = register("ionite_bow", BowItem::new,
 			new Item.Properties().durability(768).enchantable(1));
@@ -55,6 +58,16 @@ public final class ModItems {
 	public static final Item STAR_FRAGMENT = register("star_fragment", Item::new,
 			new Item.Properties());
 
+	public static final Item IONITE_MACE = register("ionite_mace", IoniteMaceItem::new,
+			new Item.Properties()
+					.rarity(Rarity.EPIC)
+					.durability(2031)
+					.enchantable(15)
+					.repairable(IONITE_GEM)
+					.attributes(MaceItem.createAttributes())
+					.component(DataComponents.TOOL, MaceItem.createToolProperties())
+					.component(DataComponents.WEAPON, new Weapon(1)));
+
 	private static Item armor(String name, ArmorType type) {
 		return register(name, Item::new, new Item.Properties()
 				.humanoidArmor(ModMaterials.ARMOR, type)
@@ -63,7 +76,7 @@ public final class ModItems {
 
 	private static Item register(String name, Function<Item.Properties, Item> factory, Item.Properties properties) {
 		ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, IoniteStarfall.id(name));
-		return Registry.register(BuiltInRegistries.ITEM, key, factory.apply(properties.setId(key)));
+		return Registry.register(BuiltInRegistries.ITEM, key, factory.apply(properties.fireResistant().setId(key)));
 	}
 
 	public static void initialize() {

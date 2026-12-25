@@ -32,6 +32,7 @@ public final class Starfall {
 			EntityType.Builder.<StarfallSentinel>of(StarfallSentinel::new, MobCategory.MONSTER)
 					.sized(1.3F, 2.5F)
 					.fireImmune()
+					.notInPeaceful()
 					.build(SENTINEL_KEY));
 
 	public static void initialize() {

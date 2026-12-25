@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "ionitestarfall:star_fragment",
+    "B": "ionitestarfall:ionite_block",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "F",
+    "B",
+    "S"
+  ],
+  "result": {
+    "id": "ionitestarfall:ionite_mace"
+  }
+}

@@ -14,6 +14,7 @@ import com.rogueion.ionitestarfall.block.ModBlocks;
 import com.rogueion.ionitestarfall.item.ModCreativeTab;
 import com.rogueion.ionitestarfall.item.ModItems;
 import com.rogueion.ionitestarfall.starfall.Starfall;
+import com.rogueion.ionitestarfall.starfall.StarlightMend;
 
 public class IoniteStarfall implements ModInitializer {
 	public static final String MOD_ID = "ionitestarfall";
@@ -27,6 +28,7 @@ public class IoniteStarfall implements ModInitializer {
 		ModItems.initialize();
 		ModCreativeTab.initialize();
 		Starfall.initialize();
+		StarlightMend.initialize();
 
 		BiomeModifications.addFeature(
 				BiomeSelectors.foundInOverworld(),

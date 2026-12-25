@@ -26,6 +26,7 @@ public final class ModCreativeTab {
 						output.accept(ModItems.RAW_IONITE);
 						output.accept(ModItems.IONITE_GEM);
 						output.accept(ModItems.IONITE_SWORD);
+						output.accept(ModItems.IONITE_MACE);
 						output.accept(ModItems.IONITE_PICKAXE);
 						output.accept(ModItems.IONITE_AXE);
 						output.accept(ModItems.IONITE_SHOVEL);

@@ -20,5 +20,6 @@
   "block.ionitestarfall.meteor_core": "Meteor Core",
   "message.ionitestarfall.guardian_wakes": "Something stirs in the crater...",
   "item.ionitestarfall.star_fragment": "Star Fragment",
-  "entity.ionitestarfall.starfall_sentinel": "Starfall Sentinel"
+  "entity.ionitestarfall.starfall_sentinel": "Starfall Sentinel",
+  "item.ionitestarfall.ionite_mace": "Ionite Mace"
 }

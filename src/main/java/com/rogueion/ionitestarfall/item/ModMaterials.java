@@ -17,13 +17,13 @@ import net.minecraft.world.item.equipment.EquipmentAssets;
 import com.rogueion.ionitestarfall.IoniteStarfall;
 
 public final class ModMaterials {
-	public static final int ARMOR_DURABILITY = 25;
+	public static final int ARMOR_DURABILITY = 37;
 
 	public static final ToolMaterial TOOL = new ToolMaterial(
-			BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
-			1561, // durability
+			BlockTags.INCORRECT_FOR_NETHERITE_TOOL,
+			2031, // durability
 			9.0F, // mining speed
-			3.5F, // attack damage bonus
+			4.0F, // attack damage bonus
 			15,   // enchantability
 			itemTag("ionite_tool_materials"));
 
@@ -36,8 +36,8 @@ public final class ModMaterials {
 					ArmorType.BOOTS, 3),
 			15, // enchantability
 			SoundEvents.ARMOR_EQUIP_DIAMOND,
-			2.0F, // toughness
-			0.0F, // knockback resistance
+			3.0F, // toughness
+			0.1F, // knockback resistance
 			itemTag("ionite_armor_materials"),
 			ResourceKey.<EquipmentAsset>create(EquipmentAssets.ROOT_ID, IoniteStarfall.id("ionite")));
 
