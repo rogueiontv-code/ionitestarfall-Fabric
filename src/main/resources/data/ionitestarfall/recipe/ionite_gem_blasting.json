@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "ionitestarfall:raw_ionite",
+  "result": {
+    "id": "ionitestarfall:ionite_gem"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

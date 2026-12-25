@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GGG", "GGG", "GGG"],
+  "key": {
+    "G": "ionitestarfall:ionite_gem"
+  },
+  "result": {
+    "id": "ionitestarfall:ionite_block",
+    "count": 1
+  }
+}

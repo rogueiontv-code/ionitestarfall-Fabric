@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ionitestarfall:block/raw_ionite_block"
+  }
+}

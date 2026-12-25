@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ionitestarfall:ionite"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ionitestarfall:ionite"
+      }
+    ]
+  }
+}

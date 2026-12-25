@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "ionitestarfall",
+	"version": "${version}",
+	"name": "Ionite: Starfall",
+	"description": "Mine Ionite, forge powerful gear, and hunt down meteor crash sites in the Starfall update of the Ionite Mod.!",
+	"authors": [
+		"RogueIon!"
+	],
+	"contact": {
+		"homepage": "https://ionwiki.netlify.app/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ionitestarfall/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.rogueion.ionitestarfall.IoniteStarfall"
+		],
+		"client": [
+			"com.rogueion.ionitestarfall.client.IoniteStarfallClient"
+		]
+	},
+	"mixins": [
+		"ionitestarfall.mixins.json",
+		{
+			"config": "ionitestarfall.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["RRR", "RRR", "RRR"],
+  "key": {
+    "R": "ionitestarfall:raw_ionite"
+  },
+  "result": {
+    "id": "ionitestarfall:raw_ionite_block",
+    "count": 1
+  }
+}

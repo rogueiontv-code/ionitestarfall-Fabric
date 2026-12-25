@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GG", "GS", " S"],
+  "key": {
+    "G": "ionitestarfall:ionite_gem",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "ionitestarfall:ionite_axe",
+    "count": 1
+  }
+}

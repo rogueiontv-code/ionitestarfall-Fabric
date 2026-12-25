@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["ionitestarfall:raw_ionite_block"],
+  "result": {
+    "id": "ionitestarfall:raw_ionite",
+    "count": 9
+  }
+}

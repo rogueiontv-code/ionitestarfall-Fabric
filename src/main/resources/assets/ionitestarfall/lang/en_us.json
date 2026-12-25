@@ -1,0 +1,20 @@
+{
+  "item.ionitestarfall.raw_ionite": "Raw Ionite",
+  "item.ionitestarfall.ionite_gem": "Ionite Gem",
+  "item.ionitestarfall.ionite_sword": "Ionite Sword",
+  "item.ionitestarfall.ionite_pickaxe": "Ionite Pickaxe",
+  "item.ionitestarfall.ionite_axe": "Ionite Axe",
+  "item.ionitestarfall.ionite_shovel": "Ionite Shovel",
+  "item.ionitestarfall.ionite_hoe": "Ionite Hoe",
+  "item.ionitestarfall.ionite_helmet": "Ionite Helmet",
+  "item.ionitestarfall.ionite_chestplate": "Ionite Chestplate",
+  "item.ionitestarfall.ionite_leggings": "Ionite Leggings",
+  "item.ionitestarfall.ionite_boots": "Ionite Boots",
+  "block.ionitestarfall.ionite_ore": "Ionite Ore",
+  "block.ionitestarfall.deepslate_ionite_ore": "Deepslate Ionite Ore",
+  "block.ionitestarfall.ionite_block": "Block of Ionite",
+  "block.ionitestarfall.raw_ionite_block": "Raw Ionite Block",
+  "itemGroup.ionitestarfall.ionite_tab": "Ionite",
+  "item.ionitestarfall.ionite_bow": "Ionite Bow",
+  "item.ionitestarfall.ionite_crossbow": "Ionite Crossbow"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ionitestarfall:ionite_pickaxe",
+    "ionitestarfall:ionite_axe",
+    "ionitestarfall:ionite_shovel",
+    "ionitestarfall:ionite_hoe"
+  ]
+}
