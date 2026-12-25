@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:compass",
+    "ionitestarfall:ionite_gem"
+  ],
+  "result": {
+    "id": "ionitestarfall:crater_compass"
+  }
+}

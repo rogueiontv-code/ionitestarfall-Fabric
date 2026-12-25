@@ -21,5 +21,8 @@
   "message.ionitestarfall.guardian_wakes": "Something stirs in the crater...",
   "item.ionitestarfall.star_fragment": "Star Fragment",
   "entity.ionitestarfall.starfall_sentinel": "Starfall Sentinel",
-  "item.ionitestarfall.ionite_mace": "Ionite Mace"
+  "item.ionitestarfall.ionite_mace": "Ionite Mace",
+  "item.ionitestarfall.crater_compass": "Crater Compass",
+  "message.ionitestarfall.signal": "Meteor signal: %s blocks away",
+  "message.ionitestarfall.no_signal": "No meteor signal here."
 }

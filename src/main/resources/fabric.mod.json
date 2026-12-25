@@ -11,7 +11,7 @@
     "homepage": "https://ionwiki.netlify.app/",
     "sources": "https://github.com/rogueiontv-code/ionitestarfall-Fabric"
   },
-  "license": "CC0-1.0",
+  "license": "All-Rights-Reserved",
   "icon": "assets/ionitestarfall/icon.png",
   "environment": "*",
   "entrypoints": {

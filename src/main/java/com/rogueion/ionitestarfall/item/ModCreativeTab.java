@@ -23,6 +23,7 @@ public final class ModCreativeTab {
 						output.accept(ModBlocks.IONITE_BLOCK);
 						output.accept(ModBlocks.METEOR_CORE);
 						output.accept(ModItems.STAR_FRAGMENT);
+						output.accept(ModItems.CRATER_COMPASS);
 						output.accept(ModItems.RAW_IONITE);
 						output.accept(ModItems.IONITE_GEM);
 						output.accept(ModItems.IONITE_SWORD);

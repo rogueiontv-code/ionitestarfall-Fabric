@@ -68,6 +68,9 @@ public final class ModItems {
 					.component(DataComponents.TOOL, MaceItem.createToolProperties())
 					.component(DataComponents.WEAPON, new Weapon(1)));
 
+	public static final Item CRATER_COMPASS = register("crater_compass", CraterCompassItem::new,
+			new Item.Properties().stacksTo(1));
+
 	private static Item armor(String name, ArmorType type) {
 		return register(name, Item::new, new Item.Properties()
 				.humanoidArmor(ModMaterials.ARMOR, type)

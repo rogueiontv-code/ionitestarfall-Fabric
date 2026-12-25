@@ -11,6 +11,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.EntitySpawnReason;
@@ -47,7 +48,8 @@ public final class Starfall {
 				ResourceKey.create(Registries.PLACED_FEATURE, IoniteStarfall.id("meteor_crater")));
 
 		PlayerBlockBreakEvents.AFTER.register((level, player, pos, state, blockEntity) -> {
-			if (!level.isClientSide() && state.is(ModBlocks.METEOR_CORE)) {
+			if (level instanceof ServerLevel serverLevel && state.is(ModBlocks.METEOR_CORE)) {
+				CraterSites.claim(serverLevel, pos);
 				wakeGuardian(level, player, pos);
 			}
 		});
@@ -61,6 +63,7 @@ public final class Starfall {
 		}
 
 		sentinel.setPos(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5);
+		sentinel.startRising();
 		level.addFreshEntity(sentinel);
 		level.playSound(null, pos, SoundEvents.WARDEN_EMERGE, SoundSource.HOSTILE, 1.0F, 1.0F);
 		player.sendSystemMessage(Component.translatable("message.ionitestarfall.guardian_wakes"));
