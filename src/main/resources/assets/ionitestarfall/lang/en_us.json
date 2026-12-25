@@ -16,5 +16,7 @@
   "block.ionitestarfall.raw_ionite_block": "Raw Ionite Block",
   "itemGroup.ionitestarfall.ionite_tab": "Ionite",
   "item.ionitestarfall.ionite_bow": "Ionite Bow",
-  "item.ionitestarfall.ionite_crossbow": "Ionite Crossbow"
+  "item.ionitestarfall.ionite_crossbow": "Ionite Crossbow",
+  "block.ionitestarfall.meteor_core": "Meteor Core",
+  "message.ionitestarfall.guardian_wakes": "Something stirs in the crater..."
 }

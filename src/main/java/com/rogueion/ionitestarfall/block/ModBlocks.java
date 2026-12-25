@@ -31,6 +31,9 @@ public final class ModBlocks {
 	public static final Block RAW_IONITE_BLOCK = register("raw_ionite_block",
 			Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.RAW_IRON_BLOCK));
 
+	public static final Block METEOR_CORE = register("meteor_core",
+			Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).lightLevel(state -> 10));
+
 	private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory,
 			BlockBehaviour.Properties properties) {
 		ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, IoniteStarfall.id(name));

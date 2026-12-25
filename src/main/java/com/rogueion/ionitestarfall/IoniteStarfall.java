@@ -13,6 +13,7 @@ import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import com.rogueion.ionitestarfall.block.ModBlocks;
 import com.rogueion.ionitestarfall.item.ModCreativeTab;
 import com.rogueion.ionitestarfall.item.ModItems;
+import com.rogueion.ionitestarfall.starfall.Starfall;
 
 public class IoniteStarfall implements ModInitializer {
 	public static final String MOD_ID = "ionitestarfall";
@@ -25,6 +26,7 @@ public class IoniteStarfall implements ModInitializer {
 		ModBlocks.initialize();
 		ModItems.initialize();
 		ModCreativeTab.initialize();
+		Starfall.initialize();
 
 		BiomeModifications.addFeature(
 				BiomeSelectors.foundInOverworld(),

@@ -21,6 +21,7 @@ public final class ModCreativeTab {
 						output.accept(ModBlocks.DEEPSLATE_IONITE_ORE);
 						output.accept(ModBlocks.RAW_IONITE_BLOCK);
 						output.accept(ModBlocks.IONITE_BLOCK);
+						output.accept(ModBlocks.METEOR_CORE);
 						output.accept(ModItems.RAW_IONITE);
 						output.accept(ModItems.IONITE_GEM);
 						output.accept(ModItems.IONITE_SWORD);
