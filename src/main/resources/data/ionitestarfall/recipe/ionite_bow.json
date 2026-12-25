@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "ionitestarfall:ionite_gem",
+    "S": "minecraft:stick",
+    "X": "minecraft:string"
+  },
+  "pattern": [
+    " GX",
+    "S X",
+    " GX"
+  ],
+  "result": {
+    "id": "ionitestarfall:ionite_bow"
+  }
+}

@@ -1,27 +1,36 @@
 package com.rogueion.ionitestarfall;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.levelgen.GenerationStep;
+import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import com.rogueion.ionitestarfall.block.ModBlocks;
+import com.rogueion.ionitestarfall.item.ModCreativeTab;
+import com.rogueion.ionitestarfall.item.ModItems;
 
 public class IoniteStarfall implements ModInitializer {
 	public static final String MOD_ID = "ionitestarfall";
 
-	// This logger is used to write text to the console and the log file.
-	// It is considered best practice to use your mod id as the logger's name.
-	// That way, it's clear which mod wrote info, warnings, and errors.
-	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+	private static final ResourceKey<PlacedFeature> IONITE_ORE =
+			ResourceKey.create(Registries.PLACED_FEATURE, id("ionite_ore"));
 
 	@Override
 	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
+		ModBlocks.initialize();
+		ModItems.initialize();
+		ModCreativeTab.initialize();
 
-		LOGGER.info("Hello Fabric world!");
+		BiomeModifications.addFeature(
+				BiomeSelectors.foundInOverworld(),
+				GenerationStep.Decoration.UNDERGROUND_ORES,
+				IONITE_ORE
+		);
 	}
 
 	public static Identifier id(String path) {

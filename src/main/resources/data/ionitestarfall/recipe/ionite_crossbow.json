@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": "ionitestarfall:ionite_gem",
+    "S": "minecraft:stick",
+    "X": "minecraft:string",
+    "T": "minecraft:tripwire_hook"
+  },
+  "pattern": [
+    "SGS",
+    "XTX",
+    " S "
+  ],
+  "result": {
+    "id": "ionitestarfall:ionite_crossbow"
+  }
+}

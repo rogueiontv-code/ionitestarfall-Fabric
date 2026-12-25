@@ -1,8 +1,17 @@
 {
   "type": "minecraft:block",
-  "pools": [{
-    "rolls": 1,
-    "entries": [{ "type": "minecraft:item", "name": "ionitestarfall:raw_ionite_block" }],
-    "conditions": [{ "condition": "minecraft:survives_explosion" }]
-  }]
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ionitestarfall:raw_ionite_block"
+        }
+      ]
+    }
+  ]
 }
