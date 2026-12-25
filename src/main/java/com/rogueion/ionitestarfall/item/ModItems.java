@@ -52,6 +52,9 @@ public final class ModItems {
 
 	public static final Item IONITE_BOOTS = armor("ionite_boots", ArmorType.BOOTS);
 
+	public static final Item STAR_FRAGMENT = register("star_fragment", Item::new,
+			new Item.Properties());
+
 	private static Item armor(String name, ArmorType type) {
 		return register(name, Item::new, new Item.Properties()
 				.humanoidArmor(ModMaterials.ARMOR, type)
